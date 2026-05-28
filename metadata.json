@@ -1,0 +1,10 @@
+{
+  "name": "HandCursor",
+  "description": "Adaptive webcam-based hand gesture controller (Virtual Mouse) including 21-node skeletal models, active filters, and custom smart widgets.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
