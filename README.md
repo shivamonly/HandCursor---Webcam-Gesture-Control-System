@@ -6,7 +6,7 @@ Ideal for accessibility integration, human-computer interaction (HCI) research, 
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
 ### 1. 21-Node Skeletal Hand Tracker
 *   **MediaPipe Integration**: Utilizes CPU/GPU-accelerated landmark estimation to capture a live 21-node hand skeleton, tracking wrist coordinates, knuckles, and individual fingertip coordinates.
@@ -33,7 +33,7 @@ Ideal for accessibility integration, human-computer interaction (HCI) research, 
 
 ---
 
-## 📂 Codebase Architecture
+##  Codebase Architecture
 
 The application is highly modular and written in clean TypeScript:
 
@@ -49,7 +49,7 @@ The application is highly modular and written in clean TypeScript:
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 Make sure you have [Node.js](https://nodejs.org/) (v18 or higher) installed on your system.
@@ -77,7 +77,7 @@ Make sure you have [Node.js](https://nodejs.org/) (v18 or higher) installed on y
 
 ---
 
-## ⚡ Netlify Deployment Config
+##  Netlify Deployment Config
 
 The repository is built out-of-the-box for high-performance CDN deployment on Netlify.
 
